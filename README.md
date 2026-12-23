@@ -37,9 +37,6 @@
 23. [Screenshots](#23-screenshots)
 24. [Project Folder Structure](#24-project-folder-structure)
 25. [Future Scope](#25-future-scope)
-26. [Limitations](#26-limitations)
-27. [Contributors](#27-contributors)
-28. [License](#28-license)
 
 ---
 
