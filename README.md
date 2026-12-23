@@ -398,19 +398,4 @@ CampusFix/
 
 ---
 
-## 26. Limitations
 
-- `API_BASE_URL` and `AUTH_BASE_URL` are configured for `http://localhost:5000` (not yet parameterized via `VITE_API_URL`).
-- No automated unit/integration test suite (Jest/Vitest) is currently configured.
-
----
-
-## 27. Contributors
-
-- **Mayur** — Project Author & Developer
-
----
-
-## 28. License
-
-This project is developed for educational / college assignment purposes.
